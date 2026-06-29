@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Galaxy</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat&display=swap" rel="stylesheet" />
+    <script src="https://kit.fontawesome.com/f77600b8df.js" crossorigin="anonymous"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/animejs/3.2.1/anime.min.js"></script>
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.JS" defer></script>
+  </head>
+  <body>
+    <nav>
+      <div class="nav-left">
+        <div class="logo">GALAXY</div>
+      </div>
+
+      <div class="nav-right">
+        <div class="nav-item" onclick="document.getElementById('about').scrollIntoView({ behavior: 'smooth' })">Проект</div>
+        <div class="nav-item" onclick="document.getElementById('team').scrollIntoView({ behavior: 'smooth' })">Команда</div>
+        <div class="nav-item" onclick="document.getElementById('merch').scrollIntoView({ behavior: 'smooth' })">Мерч</div>
+        <div class="nav-item" onclick="document.getElementById('submit').scrollIntoView({ behavior: 'smooth' })">Заявка</div>
+        <div class="nav-item cart-button" title="Открыть корзину">
+          <span class="cart-text">Корзина</span>
+          <span class="cart-amount">0</span>
+        </div>
+        <div class="nav-item switch-theme-button" title="Сменить тему">Тема</div>
+      </div>
+    </nav>
+    <header>
+      <canvas id="starfield"></canvas>
+      <h1 class="main-title">Летим на <span class="mars mars1">марс</span></h1>
+      <div class="subtext">Откройте для себя новые миры</div>
+      <div class="arrow-next"><i class="fa-solid fa-arrow-down"></i></div>
+    </header>
+    <main>
+      <section class="section1" id="about">
+        <h1>О проекте</h1>
+        <div class="about-wrapper">
+          <p>
+            Во времена активного освоения космоса, полеты на Луну стали доступны богатым людям из развитых стран. С тех прошло
+            несколько сотен лет, за которые развитие технологий совершило новый виток. Сейчас полетами на луну
+            <i>никого не удивить</i>.
+          </p>
+          <p>
+            Если вы хотите испытать новые ощущения, выйти за рамки и превнести в свою жизнь что-то кардинально новое - у вас есть все
+            шансы стать одним из первых счастливчиков, покоривших глубины космоса. Впервые в истории человечества мы делаем доступными
+            полёты на
+            <span class="mars mars2"><b>Марс</b></span
+            >.
+          </p>
+          <p>
+            До сих пор Красный Гигант покоряли лишь ученые и исследователи. Потребовались сотни лет и не одна техническая революция,
+            чтобы
+            <span class="mars mars3">Марс</span> стал пригодным для колониальной жизни и частных визитов. Проект Galaxy первым получил
+            уникальное право организации частных рейсов на <span class="mars mars4">Марс</span>.
+          </p>
+          <p>Добро пожаловать в <b>новый мир</b>.</p>
+        </div>
+      </section>
+      <section class="section2" id="team">
+        <h1>Команда</h1>
+        <div class="team-wrapper">
+          <div class="team-item team1">
+            <div class="team-item-top"></div>
+            <div class="team-item-bottom">
+              <h2>Джамал</h2>
+              <p>Капитан корабля. За плечами десятки полетов и сплоченная команда.</p>
+            </div>
+          </div>
+          <div class="team-item team2">
+            <div class="team-item-top"></div>
+            <div class="team-item-bottom">
+              <h2>Артем</h2>
+              <p>Первый пилот. Поднимет и приземлит любой корабль.</p>
+            </div>
+          </div>
+          <div class="team-item team3">
+            <div class="team-item-top"></div>
+            <div class="team-item-bottom">
+              <h2>Данил</h2>
+              <p>Второй пилот.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="section4" id="merch">
+        <h1>Мерч</h1>
+        <div class="merch-wrapper">
+          <div class="merch-item merch1">
+            <div class="merch-item-top"></div>
+            <div class="merch-item-bottom">
+              <h2 class="merch-item-name">[название]</h2>
+              <p class="merch-item-descr">[описание]</p>
+              <div class="add-to-cart-group">
+                <div class="add-to-cart-btn">
+                  <i class="fa-solid fa-cart-shopping"></i>
+                </div>
+                &nbsp;- <span class="merch-item-price">[цена]</span>р.
+              </div>
+            </div>
+          </div>
+          <div class="merch-item merch2">
+            <div class="merch-item-top"></div>
+            <div class="merch-item-bottom">
+              <h2 class="merch-item-name">[название]</h2>
+              <p class="merch-item-descr">[описание]</p>
+              <div class="add-to-cart-group">
+                <div class="add-to-cart-btn">
+                  <i class="fa-solid fa-cart-shopping"></i>
+                </div>
+                &nbsp;- <span class="merch-item-price">[цена]</span>р.
+              </div>
+            </div>
+          </div>
+          <div class="merch-item merch3">
+            <div class="merch-item-top"></div>
+            <div class="merch-item-bottom">
+              <h2 class="merch-item-name">[название]</h2>
+              <p class="merch-item-descr">[описание]</p>
+              <div class="add-to-cart-group">
+                <div class="add-to-cart-btn">
+                  <i class="fa-solid fa-cart-shopping"></i>
+                </div>
+                &nbsp;- <span class="merch-item-price">[цена]</span>р.
+              </div>
+            </div>
+          </div>
+          <div class="merch-item merch4">
+            <div class="merch-item-top"></div>
+            <div class="merch-item-bottom">
+              <h2 class="merch-item-name">[название]</h2>
+              <p class="merch-item-descr">[описание]</p>
+              <div class="add-to-cart-group">
+                <div class="add-to-cart-btn">
+                  <i class="fa-solid fa-cart-shopping"></i>
+                </div>
+                &nbsp;- <span class="merch-item-price">[цена]</span>р.
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="section3" id="submit">
+        <div class="submit-wrapper">
+          <h1>Заявка</h1>
+          <div class="submit-form">
+            <input class="submit-input" id="name" type="text" placeholder="имя" />
+            <p class="submit-input-label">имя</p>
+
+            <input class="submit-input" id="email" type="email" placeholder="e-mail" />
+            <p class="submit-input-label">e-mail</p>
+
+            <input class="submit-input" id="phone" type="text" placeholder="телефон" />
+            <p class="submit-input-label">номер телефона</p>
+
+            <div class="submit-input-row">
+              <div class="group">
+                <input class="submit-input row-item days-input" type="number" placeholder="дни" />
+                <p class="submit-input-label">дней на <span class="mars mars5">Марсе</span></p>
+              </div>
+              <div class="group">
+                <select class="submit-select row-item" placeholder="каюта">
+                  <option value="1000" selected="selected">Базовый</option>
+                  <option value="2000">Премиум</option>
+                  <option value="3000">Люкс</option>
+                </select>
+                <p class="submit-input-label">класс каюты</p>
+              </div>
+            </div>
+          </div>
+          <div class="submit-btn-row">
+            <div class="submit-btn submit-btn-calc">Стоимость</div>
+            <div class="submit-btn submit-btn-send">Отправить</div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <div id="cart-modal" class="cart-modal hidden">
+      <div class="cart-modal-inner">
+        <div class="cart-header">
+          <h3>Корзина</h3>
+          <div class="close-cart">&times;</div>
+        </div>
+        <div class="cart-items"></div>
+        <div class="cart-footer">
+          <div class="cart-total">Итого: <span class="cart-total-value">0</span> р.</div>
+          <div class="cart-actions">
+            <button class="clear-cart">Очистить</button>
+            <button class="checkout">Оформить</button>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div id="toast" class="toast hidden"></div>
+  </body>
+</html>
